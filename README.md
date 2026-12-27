@@ -1,4 +1,13 @@
+> [!CAUTION]
+> **本仓库已停用并归档 / ARCHIVED & DISCONTINUED**
+>
+> `zedeeee/UCLC-config` 及旧版 `.ini` 配置文件（`config.ini`、`alias.ini`、`hotkey.ini`）已停止维护，不再作为 [UCLC](https://github.com/zedeeee/UCLC) 的 `user-config/` 子模块引入。
+>
+> - **现行配置方式**：使用 UCLC v3 图形化设置中心（右键托盘图标 → `设置...` / `Settings...`），配置统一以 JSON 格式保存。
+> - **旧版 `.ini` 迁移**：新版 UCLC 已移除旧版 `.ini` 自动迁移；如需迁移历史 `.ini` 配置，请先使用 UCLC `v3.2.x` 版本过渡生成 JSON 配置。
+> - 以下内容仅作历史归档与 Command ID 导出方法参考。
 
+---
 
 # 用户别名 和 快捷键 配置方法
 
